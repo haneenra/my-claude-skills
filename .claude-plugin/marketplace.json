@@ -1,0 +1,304 @@
+{
+  "name": "haneen-skills",
+  "owner": {
+    "name": "haneenra",
+    "url": "https://github.com/haneenra"
+  },
+  "metadata": {
+    "description": "A curated collection of open-source Claude Code skills and plugins. Every plugin keeps its original license and points to its original authors."
+  },
+  "plugins": [
+    {
+      "name": "taste-skill",
+      "source": "./01-taste-skill",
+      "description": "Design and critique distinctive websites and landing pages with art direction and a local browser check, plus plain-language web copy.",
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "category": "design"
+    },
+    {
+      "name": "impeccable",
+      "source": "./02-impeccable",
+      "description": "Design fluency for frontends: 1 skill, 24 commands (critique, audit, polish) and AI-slop detection. Note: runs hooks after edits in every session.",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "category": "design"
+    },
+    {
+      "name": "playwright-cli",
+      "source": "./03-playwright-cli",
+      "description": "Skill for driving a real browser with playwright-cli. Needs: npm install -g @playwright/cli@latest",
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "repository": "https://github.com/microsoft/playwright-cli",
+      "license": "Apache-2.0",
+      "category": "development",
+      "strict": false,
+      "skills": [
+        "./skills/playwright-cli"
+      ]
+    },
+    {
+      "name": "diagram-design",
+      "source": "./04-diagram-design",
+      "description": "Editorial diagrams in your brand as HTML/SVG: architecture, flowcharts, timelines, journeys, charts and more.",
+      "homepage": "https://github.com/cathrynlavery/diagram-design",
+      "repository": "https://github.com/cathrynlavery/diagram-design",
+      "license": "MIT",
+      "category": "design"
+    },
+    {
+      "name": "logo-design",
+      "source": "./05-logo-design",
+      "description": "Logo and brand-mark design from brief to production files, with a 1,400+ logo reference library.",
+      "homepage": "https://github.com/kaankiziltug/logo-design-skill",
+      "repository": "https://github.com/kaankiziltug/logo-design-skill",
+      "license": "MIT",
+      "category": "design"
+    },
+    {
+      "name": "hyperframes",
+      "source": "./06-hyperframes/skills",
+      "description": "HyperFrames by HeyGen: write HTML, render video. Captions, motion, registry of ~450 blocks, Figma, slideshows.",
+      "homepage": "https://github.com/heygen-com/hyperframes",
+      "repository": "https://github.com/heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "category": "video",
+      "skills": [
+        "./hyperframes",
+        "./hyperframes-cli",
+        "./hyperframes-registry",
+        "./media-use",
+        "./reverse-any-video",
+        "./style-sampling",
+        "./figma",
+        "./slideshow",
+        "./remotion-to-hyperframes"
+      ]
+    },
+    {
+      "name": "cinematic-skill",
+      "source": "./07-cinematic-skill",
+      "description": "Narrated cinematic films built entirely from code: documentaries, product launches, explainers. Needs ffmpeg and Python packages.",
+      "homepage": "https://github.com/Moh4696/cinematic-skill",
+      "repository": "https://github.com/Moh4696/cinematic-skill",
+      "license": "MIT",
+      "category": "video"
+    },
+    {
+      "name": "instagram-agent",
+      "source": "./08-instagram-agent",
+      "description": "13 skills that run an Instagram account: reels from 26 hook formulas, captions, carousels, stories, viral research, humanizer.",
+      "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "repository": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "license": "MIT",
+      "category": "marketing"
+    },
+    {
+      "name": "agent-reach",
+      "source": "./09-agent-reach",
+      "description": "Skill for the Agent Reach CLI (read YouTube, Reddit, GitHub, X, web). Needs the CLI: see 09-agent-reach/install.md",
+      "homepage": "https://github.com/Panniantong/Agent-Reach",
+      "repository": "https://github.com/Panniantong/Agent-Reach",
+      "license": "MIT",
+      "category": "research",
+      "strict": false,
+      "skills": [
+        "./skill"
+      ]
+    },
+    {
+      "name": "replica-skill",
+      "source": "./10-replica",
+      "description": "11 skills that clone an app: recon, rebuild, test, diff against the original, rebrand, launch, deploy.",
+      "homepage": "https://github.com/Jakeschincariol/replica-skill",
+      "repository": "https://github.com/Jakeschincariol/replica-skill",
+      "license": "MIT",
+      "category": "development"
+    },
+    {
+      "name": "agency-design",
+      "source": "./11-the-agency",
+      "description": "The Agency: specialist AI agents for design.",
+      "homepage": "https://github.com/msitarzewski/agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT",
+      "category": "agents",
+      "strict": false,
+      "agents": [
+        "./design/design-brand-guardian.md",
+        "./design/design-image-prompt-engineer.md",
+        "./design/design-inclusive-visuals-specialist.md",
+        "./design/design-persona-walkthrough.md",
+        "./design/design-ui-designer.md",
+        "./design/design-ui-finish-gate-reviewer.md",
+        "./design/design-ux-architect.md",
+        "./design/design-ux-researcher.md",
+        "./design/design-visual-storyteller.md",
+        "./design/design-whimsy-injector.md"
+      ]
+    },
+    {
+      "name": "agency-marketing",
+      "source": "./11-the-agency",
+      "description": "The Agency: specialist AI agents for marketing.",
+      "homepage": "https://github.com/msitarzewski/agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT",
+      "category": "agents",
+      "strict": false,
+      "agents": [
+        "./marketing/marketing-aeo-foundations.md",
+        "./marketing/marketing-agentic-search-optimizer.md",
+        "./marketing/marketing-ai-citation-strategist.md",
+        "./marketing/marketing-app-store-optimizer.md",
+        "./marketing/marketing-baidu-seo-specialist.md",
+        "./marketing/marketing-bilibili-content-strategist.md",
+        "./marketing/marketing-book-co-author.md",
+        "./marketing/marketing-carousel-growth-engine.md",
+        "./marketing/marketing-china-ecommerce-operator.md",
+        "./marketing/marketing-china-market-localization-strategist.md",
+        "./marketing/marketing-content-creator.md",
+        "./marketing/marketing-cross-border-ecommerce.md",
+        "./marketing/marketing-developer-community-builder.md",
+        "./marketing/marketing-douyin-strategist.md",
+        "./marketing/marketing-email-strategist.md",
+        "./marketing/marketing-global-podcast-strategist.md",
+        "./marketing/marketing-growth-hacker.md",
+        "./marketing/marketing-instagram-curator.md",
+        "./marketing/marketing-kuaishou-strategist.md",
+        "./marketing/marketing-linkedin-content-creator.md",
+        "./marketing/marketing-livestream-commerce-coach.md",
+        "./marketing/marketing-multi-platform-publisher.md",
+        "./marketing/marketing-podcast-strategist.md",
+        "./marketing/marketing-pr-communications-manager.md",
+        "./marketing/marketing-private-domain-operator.md",
+        "./marketing/marketing-reddit-community-builder.md",
+        "./marketing/marketing-seo-specialist.md",
+        "./marketing/marketing-short-video-editing-coach.md",
+        "./marketing/marketing-social-media-strategist.md",
+        "./marketing/marketing-tiktok-strategist.md",
+        "./marketing/marketing-twitter-engager.md",
+        "./marketing/marketing-video-optimization-specialist.md",
+        "./marketing/marketing-wechat-official-account.md",
+        "./marketing/marketing-weibo-strategist.md",
+        "./marketing/marketing-x-twitter-intelligence-analyst.md",
+        "./marketing/marketing-xiaohongshu-specialist.md",
+        "./marketing/marketing-zhihu-strategist.md"
+      ]
+    },
+    {
+      "name": "agency-paid-media",
+      "source": "./11-the-agency",
+      "description": "The Agency: specialist AI agents for paid media.",
+      "homepage": "https://github.com/msitarzewski/agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT",
+      "category": "agents",
+      "strict": false,
+      "agents": [
+        "./paid-media/paid-media-auditor.md",
+        "./paid-media/paid-media-creative-strategist.md",
+        "./paid-media/paid-media-paid-social-strategist.md",
+        "./paid-media/paid-media-ppc-strategist.md",
+        "./paid-media/paid-media-programmatic-buyer.md",
+        "./paid-media/paid-media-search-query-analyst.md",
+        "./paid-media/paid-media-tracking-specialist.md"
+      ]
+    },
+    {
+      "name": "agency-product",
+      "source": "./11-the-agency",
+      "description": "The Agency: specialist AI agents for product.",
+      "homepage": "https://github.com/msitarzewski/agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT",
+      "category": "agents",
+      "strict": false,
+      "agents": [
+        "./product/product-behavioral-nudge-engine.md",
+        "./product/product-dx-engineer.md",
+        "./product/product-feedback-synthesizer.md",
+        "./product/product-manager.md",
+        "./product/product-sprint-prioritizer.md",
+        "./product/product-trend-researcher.md"
+      ]
+    },
+    {
+      "name": "agency-sales",
+      "source": "./11-the-agency",
+      "description": "The Agency: specialist AI agents for sales.",
+      "homepage": "https://github.com/msitarzewski/agency-agents",
+      "repository": "https://github.com/msitarzewski/agency-agents",
+      "license": "MIT",
+      "category": "agents",
+      "strict": false,
+      "agents": [
+        "./sales/sales-account-strategist.md",
+        "./sales/sales-coach.md",
+        "./sales/sales-deal-strategist.md",
+        "./sales/sales-discovery-coach.md",
+        "./sales/sales-engineer.md",
+        "./sales/sales-offer-lead-gen-strategist.md",
+        "./sales/sales-outbound-strategist.md",
+        "./sales/sales-pipeline-analyst.md",
+        "./sales/sales-proposal-strategist.md"
+      ]
+    },
+    {
+      "name": "superpowers",
+      "source": "./12-superpowers",
+      "description": "Core skills library: brainstorming, plans, TDD, systematic debugging, verification. Note: injects instructions at every session start.",
+      "homepage": "https://github.com/obra/superpowers",
+      "repository": "https://github.com/obra/superpowers",
+      "license": "MIT",
+      "category": "development"
+    },
+    {
+      "name": "seo-suite",
+      "source": "./13-claude-seo",
+      "description": "Full SEO analysis: 30 sub-skills and 20 sub-agents for technical SEO, content, schema, local, backlinks and AI search.",
+      "homepage": "https://github.com/AgriciDaniel/claude-seo",
+      "repository": "https://github.com/AgriciDaniel/claude-seo",
+      "license": "MIT",
+      "category": "marketing"
+    },
+    {
+      "name": "marketing-skills",
+      "source": "./14-marketing-skills",
+      "description": "53 marketing skills: copywriting, CRO, pricing, offers, emails, ads, SEO, competitors, marketing psychology.",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "repository": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT",
+      "category": "marketing"
+    },
+    {
+      "name": "paid-ads",
+      "source": "./15-claude-ads",
+      "description": "Paid ads across 12 platforms: read-only audits, competitor research, landing-page checks, draft-only changes.",
+      "homepage": "https://github.com/AgriciDaniel/claude-ads",
+      "repository": "https://github.com/AgriciDaniel/claude-ads",
+      "license": "MIT",
+      "category": "marketing"
+    },
+    {
+      "name": "kw-design",
+      "source": "./16-knowledge-work/design",
+      "description": "Anthropic Knowledge Work: design critique, accessibility review, design system, handoff, UX copy, user research.",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "license": "Apache-2.0",
+      "category": "design"
+    },
+    {
+      "name": "kw-marketing",
+      "source": "./16-knowledge-work/marketing",
+      "description": "Anthropic Knowledge Work: campaign plans, content, email sequences, brand review, performance reports, SEO audit.",
+      "homepage": "https://github.com/anthropics/knowledge-work-plugins",
+      "repository": "https://github.com/anthropics/knowledge-work-plugins",
+      "license": "Apache-2.0",
+      "category": "marketing"
+    }
+  ]
+}

@@ -9,3 +9,6 @@
 claude plugin marketplace add AgriciDaniel/claude-seo
 claude plugin install claude-seo@agricidaniel-claude-seo
 ```
+
+## Changes from the original
+- `.claude-plugin/plugin.json`: plugin name changed from `claude-seo` to `seo-suite`, because Claude Code reserves names that start with `claude-` for Anthropic. Nothing else was changed.
